@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hosted Documents</title>
+<style>
+  :root{ --forest:#1a3a2a; --cream:#eee9d8; --terracotta:#bd785c; --ink:#2a2620; --muted:#6b6457; --line:#ddd4be; --panel:#e8e1cb; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--cream); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:720px; margin:0 auto; padding:64px 28px 80px; }
+  .kicker{ display:flex; align-items:center; gap:8px; font-size:11px; font-weight:700;
+    letter-spacing:0.22em; text-transform:uppercase; color:var(--terracotta); margin-bottom:16px; }
+  .kicker .slash{ display:flex; gap:4px; }
+  .kicker .slash i{ width:9px; height:20px; transform:skewX(-22deg); display:block; }
+  .kicker .slash i:nth-child(1){ background:var(--terracotta); }
+  .kicker .slash i:nth-child(2){ background:var(--forest); }
+  .kicker .slash i:nth-child(3){ background:var(--panel); }
+  h1{ font-size:34px; font-weight:600; letter-spacing:-0.03em; margin:0 0 10px; }
+  .lead{ font-size:15px; color:var(--muted); max-width:56ch; margin:0 0 40px; }
+  .doc{ display:block; text-decoration:none; color:inherit; background:#fff;
+    border:1px solid var(--line); padding:22px 24px; margin-bottom:14px; transition:border-color .15s, transform .15s; }
+  .doc:hover{ border-color:var(--terracotta); transform:translateY(-1px); }
+  .doc .t{ font-size:18px; font-weight:600; color:var(--ink); letter-spacing:-0.01em; display:flex; align-items:center; justify-content:space-between; }
+  .doc .t .arw{ color:var(--terracotta); font-weight:700; }
+  .doc .d{ font-size:13.5px; color:var(--muted); margin-top:6px; }
+  .foot{ margin-top:48px; padding-top:20px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker"><span class="slash"><i></i><i></i><i></i></span> Hosted Documents</div>
+    <h1>Documents</h1>
+    <p class="lead">Shareable, always-current versions of these documents. Open any one, or share its direct link.</p>
+
+    <a class="doc" href="sme-guide/">
+      <div class="t">SME Delivery-Mapping Interview Guide <span class="arw">&rarr;</span></div>
+      <div class="d">Herringbone &middot; how experts describe their work, an example process map, and the review flow.</div>
+    </a>
+
+    <div class="foot">Private links &mdash; not indexed by search engines. Share the URL directly with the people who need it.</div>
+  </div>
+</body>
+</html>
